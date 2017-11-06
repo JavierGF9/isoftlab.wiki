@@ -15,5 +15,6 @@ Organización de requisitos, casos de uso, iteraciones, estimulación de horas e
 * Análisis  
 * Diseño  
 * Implementación  
-Reparto de trabajo entre los miembros del equipo.
 * Pruebas  
+
+Reparto de trabajo entre los miembros del equipo.
