@@ -1,0 +1,1 @@
+Descripción de lo realizado en cada reunión de grupo.
