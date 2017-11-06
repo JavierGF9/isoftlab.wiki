@@ -1,0 +1,39 @@
+# Requisitos funcionales
+## R.F. del servidor
+1. Añadir nuevas canciones y álbumes con precios
+2. Modificar metadatos de canciones y precios
+3. Eliminar canciones y álbumes
+4. Bucar canciones por álbum, artista o título
+5. Creación de usuarios
+6. Adquisición de canciones por parte del usuario. Mantener un registro y permitir pagos
+7. Eliminación de usuarios
+8. Envío de mensajes entre usuarios
+
+## R.F. del cliente
+9. Gestión, creación y login de usuarios
+10. Soporte para adquisición de canciones/álbumes y gestión de pagos
+11. Soporte a reproducción de productos en streaming o desde archivos locales
+12. Borrar y modificar lista de canciones
+
+# Tabla de iteraciones
+Todos los tiempos están medidos en horas
+
+| Caso de uso | Requisito funcional | Iteración | Requisitos | Análisis | Diseño | Implementación | Pruebas |
+|:------------|:--------------------|:---------:|:----------:|:--------:|:------:|:--------------:|:-------:|
+| CDU.01 | RF.01 | It.1 | 1 | 2 | 2 | 6 | 2 |
+| CDU.02 | RF.02 | It.2 | 1 | 1 | 2 | 5 | 1 |
+| CDU.04 | RF.04 | It.3 | 1 | 2 | 2 | 6 | 2 |
+| CDU.05 | RF.05 | It.4 | 1 | 1 | 2 | 5 | 1 |
+| CDU.06 | RF.06 | It.5 | 1 | 3 | 4 | 15 | 3 |
+| CDU.08 | RF.08 | It.6 | 1 | 2 | 2 | 6 | 2 |
+| CDU.03 | RF.03 | It.7 | 1 | 1 | 2 | 4 | 1 |
+| CDU.07 | RF.07 | It.8 | 1 | 1 | 2 | 4 | 1 |
+| CDU.09 | RF.09 | It.9 | 1 | 1 | 2 | 4 | 1 |
+| CDU.10 | RF.10 | It.10 | 1 | 2 | 3 | 8 | 3 |
+| CDU.11 | RF.11 | It.11 | 1 | 2 | 2 | 7 | 2 |
+| CDU.12 | RF.12 | It.12 | 1 | 1 | 2 | 4 | 1 |
+
+# Calendario
+![Mes de noviembre](https://github.com/JavierGF9/isoftlab/blob/master/wiki/calendar0.png)
+![Mes de diciembre](https://github.com/JavierGF9/isoftlab/blob/master/wiki/calendar1.png)
+![Mes de enero](https://github.com/JavierGF9/isoftlab/blob/master/wiki/calendar2.png)
