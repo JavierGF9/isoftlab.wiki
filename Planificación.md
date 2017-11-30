@@ -18,7 +18,7 @@
 # Tabla de iteraciones
 Todos los tiempos están medidos en horas
 
-| Caso de uso | Requisito funcional | Iteración | Requisitos | Análisis | Diseño | Implementación | Pruebas |
+| Caso de uso | Requisito funcional | Iteración | Requisitos | Análisis | Diseño | Implementación | Testing |
 |:------------|:--------------------|:---------:|:----------:|:--------:|:------:|:--------------:|:-------:|
 | CDU.01 | RF.01 | It.1 | 1 | 2 | 2 | 6 | 2 |
 | CDU.02 | RF.02 | It.2 | 1 | 1 | 2 | 5 | 1 |
@@ -34,7 +34,13 @@ Todos los tiempos están medidos en horas
 | CDU.12 | RF.12 | It.12 | 1 | 1 | 2 | 4 | 1 |
 
 # Planificación 
+Planificación de nuestro proyecto dividido en 12 hitos, cada uno una iteración. 
+La planificación se reparte en 39 días laborales (teniendo en cuenta que no se trabaja días festivos ni fines de semana).
+Se solapan las fases de 'Implementación' y 'Testing' con las de 'Requisitos' y 'Análisis' de la siguiente iteración.
 ![Planificación PUD](https://github.com/JavierGF9/isoftlab/blob/master/wiki/Planificacion.png)
+
+Día 1: 06/10/2017 - Inicio
+Día 39: 01/12/2017 - Fin de proyecto
 # Calendario
 ![Mes de noviembre](https://github.com/JavierGF9/isoftlab/blob/master/wiki/calendar0.png)
 ![Mes de diciembre](https://github.com/JavierGF9/isoftlab/blob/master/wiki/calendar1.png)
