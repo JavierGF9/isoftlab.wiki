@@ -33,6 +33,8 @@ Todos los tiempos están medidos en horas
 | CDU.11 | RF.11 | It.11 | 1 | 2 | 2 | 7 | 2 |
 | CDU.12 | RF.12 | It.12 | 1 | 1 | 2 | 4 | 1 |
 
+# Planificación 
+https://github.com/JavierGF9/isoftlab/blob/master/wiki/Planificacion.png
 # Calendario
 ![Mes de noviembre](https://github.com/JavierGF9/isoftlab/blob/master/wiki/calendar0.png)
 ![Mes de diciembre](https://github.com/JavierGF9/isoftlab/blob/master/wiki/calendar1.png)
