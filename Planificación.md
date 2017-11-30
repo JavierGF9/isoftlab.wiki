@@ -37,10 +37,11 @@ Todos los tiempos están medidos en horas
 Planificación de nuestro proyecto dividido en 12 hitos, cada uno una iteración. 
 La planificación se reparte en 39 días laborales (teniendo en cuenta que no se trabaja días festivos ni fines de semana).
 Se solapan las fases de 'Implementación' y 'Testing' con las de 'Requisitos' y 'Análisis' de la siguiente iteración.
+
 ![Planificación PUD](https://github.com/JavierGF9/isoftlab/blob/master/wiki/Planificacion.png)
 
-Día 1: 06/10/2017 - Inicio 
-Día 39: 01/12/2017 - Fin de proyecto
+* Día 1: 06/10/2017 - Inicio 
+* Día 39: 01/12/2017 - Fin de proyecto
 
 **R:** Requisitos
 **A:** Análisis
