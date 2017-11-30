@@ -37,8 +37,8 @@ Javier Carrión Velázquez
 Javier Gómez Fernández  
 José Manuel Heredia Oliver  
 
-**Trabajo realizado:**
-Puesta en marcha de la revisión de la reunión anterior.
+**Trabajo realizado:**  
+Puesta en marcha de la revisión de la reunión anterior.  
 Creación de redes sociales.  
 Modificación de la página web: 
 * Se añaden las redes sociales como contacto
