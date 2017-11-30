@@ -42,8 +42,8 @@ Se solapan las fases de 'Implementación' y 'Testing' con las de 'Requisitos' y 
 Día 1: 06/10/2017 - Inicio 
 Día 39: 01/12/2017 - Fin de proyecto
 
-**R:** requisitos
-**A:** análisis
-**D:** diseño
-**I:** implementación
-**T:** testing
+**R:** Requisitos
+**A:** Análisis
+**D:** Diseño
+**I:** Implementación
+**T:** Testing
