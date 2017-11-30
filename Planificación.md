@@ -40,8 +40,5 @@ Se solapan las fases de 'Implementación' y 'Testing' con las de 'Requisitos' y 
 ![Planificación PUD](https://github.com/JavierGF9/isoftlab/blob/master/wiki/Planificacion.png)
 
 Día 1: 06/10/2017 - Inicio
+
 Día 39: 01/12/2017 - Fin de proyecto
-# Calendario
-![Mes de noviembre](https://github.com/JavierGF9/isoftlab/blob/master/wiki/calendar0.png)
-![Mes de diciembre](https://github.com/JavierGF9/isoftlab/blob/master/wiki/calendar1.png)
-![Mes de enero](https://github.com/JavierGF9/isoftlab/blob/master/wiki/calendar2.png)
