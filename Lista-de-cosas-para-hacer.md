@@ -1,10 +1,10 @@
 ## Web
 - [ ] Procesos y metodologías
-- [ ] Análisis económico
-- [ ] Redes sociales
+- [X] Análisis económico
+- [X] Redes sociales
 ## Wiki
 - [ ] Actas de reunión
-- [ ] Análisis económico
+- [X] Análisis económico
 - [ ] PUD
 - [ ] Plan de gestión de configuración
 - [ ] Prototipado
