@@ -1,0 +1,44 @@
+==Coste del personal==
+
+El personal de nuestro proyecto, junto a su cargo se puede ver en el siguiente [//sites.google.com/view/isoftlabs/sobre-nosotros enlace].
+
+A continuación, estimaremos los costes del proyecto, teniendo en cuenta el coste de cada empleado, las horas que trabaja cada tipo de empleado, y el número de empleados de cada tipo:
+
+{| class="wikitable"
+|-
+! Cargo !! Coste por hora !! Horas por empleado !! Coste por empleado !! Coste total
+|-
+| Analistas || 90€ || 31 || 2790€ || 5580€
+|-
+| Diseñadores || 60€ || 27 || 1620€ || 3240€
+|-
+| Programadores || 30€ || 74 || 2220€ || 8880€
+|-
+| Testers || 20€ || 20 || 400€ || 3200€
+|}
+
+==Coste de las iteraciones==
+
+En la siguiente tabla añadiremos el coste de la iteración 0 y la última iteración (gestión y configuración del proyecto) al coste del personal en todo el proyecto. Lo resultante es el coste total del proyecto.
+
+{| class="wikitable"
+|-
+! colspan="3" | Fase !! Total
+|-
+| colspan="3" | Planificación || 500€
+|-
+| rowspan="4" | Elaboración y construcción || Analistas || 5580€
+| rowspan="4" | 20900€
+|-
+| Diseñadores || 3240€
+|-
+| Programadores || 8880€
+|-
+| Testers || 3200€
+|-
+| colspan="3" | Integración y despliegue || 1500€
+|-
+! colspan="3" | TOTAL !! 22900€
+|}
+
+Por lo tanto, el coste de nuestro proyecto será de '''22900€'''.
