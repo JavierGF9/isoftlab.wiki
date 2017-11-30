@@ -3,11 +3,11 @@
 - [X] Análisis económico
 - [X] Redes sociales
 ## Wiki
-- [ ] Actas de reunión
+- [X] Actas de reunión
 - [X] Análisis económico
-- [ ] PUD
+- [X] PUD
 - [ ] Plan de gestión de configuración
-- [ ] Prototipado
+- [X] Prototipado
 ## A tener en cuenta
 - Mensajes del commit según gestión de configuración
 - Comentar decisiones de planificación
