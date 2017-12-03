@@ -6,8 +6,8 @@
 - [X] Actas de reunión
 - [X] Análisis económico
 - [X] PUD
-- [ ] Plan de gestión de configuración
-- [X] Prototipado
+- [X] Plan de gestión de configuración
+- [ ] Prototipado
 ## A tener en cuenta
 - Mensajes del commit según gestión de configuración
 - Comentar decisiones de planificación
