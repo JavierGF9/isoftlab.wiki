@@ -1,3 +1,11 @@
+# Observaciones
+## Observaciones a considerar conforme al desarrollo del proyecto:  
+  
+Debido a diversos problemas tanto técnicos como de organización la mayor parte del las actividades del proyecto se han realizado conforma  la planificación estipulada, aunque su subida a plataformas (GitHub y Google Drive) no corresponde a dicha fecha y se han ido subiendo al final.  
+Por dichos problemas técnicos aunque los ficheros hayan sido subidos por un miembro del equipo, su realización ha podido ser realizada por otro miembro, el trabajo realizado por los distintos miembros del equipo ha sido equitativo, siendo responsables de la subida de código, diagramas y otros medios los miembros disponibles en ese momento.  
+La realización del código ha sido la fase más complicada, pudiendo faltar algún módulo en esta fase (que será resuelto antes de la realización de las pruebas de testing correspondientes).
+
+
 # Requisitos funcionales
 ## R.F. del servidor
 1. Añadir nuevas canciones y álbumes con precios
