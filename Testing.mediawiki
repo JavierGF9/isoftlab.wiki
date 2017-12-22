@@ -1,0 +1,25 @@
+Página dedicada a documentación Testing.  
+
+# Informe  
+==Clase:==  
+GestorProducto  
+ 
+
+{| class="wikitable"
+|-
+! Parámentro !! Clases de equivalencia !! Valores
+|-
+| lista || lista no vacía || cancs.conseguirTodasCanciones();
+|-
+| &emsp; || lista vacía || Cancion[] list = {};
+|-
+| id || (-inf, 0] || 100
+|- 
+| &emsp; || (0, 3] || 2
+|- 
+| &emsp; || (3, +inf) || 50
+|-
+| &emsp; || &emsp; || 0 v.límite
+|-
+| &emsp; || &emsp; || 3 v.límite
+|}
