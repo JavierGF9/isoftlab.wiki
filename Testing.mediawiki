@@ -1,13 +1,12 @@
 Página dedicada a documentación Testing.  
 
-# Informe  
-==Clase:==  
+==Informe==
+===Clase:=== 
 GestorProducto  
- 
 
 {| class="wikitable"
 |-
-! Parámentro !! Clases de equivalencia !! Valores
+! Parámetros !! Clases de equivalencia !! Valores
 |-
 | lista || lista no vacía || cancs.conseguirTodasCanciones();
 |-
