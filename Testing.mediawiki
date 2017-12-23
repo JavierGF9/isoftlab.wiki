@@ -25,3 +25,23 @@ GestorProducto
 
 Pares: A1 - A2 - A3 - A4 - A5 - B1 - B2 - B3 - B4 - B5
 
+===Clase:===
+GestorLista:  
+Añadir canción a una lista
+
+{| class="wikitable"
+|-
+! Parámetros !! Clases de equivalencia !! Valores !! Condicion
+|-
+| lista || lista existente || "Mix2017" || A
+|-
+| &emsp; || lista inexistente || "Mezcla" || B
+|-
+| Canción || canción que existe || 1|| 1
+|- 
+| &emsp; || canción que no existe || 98 || 2
+|- 
+| &emsp; || canción que ya está en la lista || 2 || 3
+|}
+
+Pares: A1 - A2 - A3 - B1 - B2 - B3  
