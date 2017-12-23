@@ -6,19 +6,19 @@ GestorProducto
 
 {| class="wikitable"
 |-
-! Parámetros !! Clases de equivalencia !! Valores
+! Parámetros !! Clases de equivalencia !! Valores !! Condicion
 |-
-| lista || lista no vacía || cancs.conseguirTodasCanciones();
+| lista || lista no vacía || cancs.conseguirTodasCanciones(); || A
 |-
-| &emsp; || lista vacía || Cancion[] list = {};
+| &emsp; || lista vacía || Cancion[] list = {}; || B
 |-
-| id || (-inf, 0] || 100
+| id || (-inf, 0] || -100 || 1
 |- 
-| &emsp; || (0, 3] || 2
+| &emsp; || (0, 3] || 2 || 2
 |- 
-| &emsp; || (3, +inf) || 50
+| &emsp; || (3, +inf) || 50 || 3
 |-
-| &emsp; || &emsp; || 0 v.límite
+| &emsp; || &emsp; || 0 v.límite || 4
 |-
-| &emsp; || &emsp; || 3 v.límite
+| &emsp; || &emsp; || 3 v.límite || 5
 |}
