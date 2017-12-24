@@ -1,5 +1,6 @@
-Página dedicada a documentación Testing.  
-
+En nuestro plan de pruebas se han escogido las clases más sustanciales de nuestro código y se han realizado testing sobre ellas, para ello hemos definido unos parámetros en algunas clases y métodos, hemos generado sus clases de equivalencia y asignado unos valores, haciendo pares de forma que todos los posibles valores de cada parámetro hagan par entre ellos.  
+  
+Debido a la falta de tiempo para la generación de un código funcional que previamente no teníamos, realización de pruebas y problemas de organización este es el resultado que hemos podido obtener con tan poco tiempo.
 ==Informe==
 ===Clase:=== 
 GestorProducto  
